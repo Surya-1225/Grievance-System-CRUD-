@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Add Grievance</h2>
+
+<form method="POST">
+    Name: <input type="text" name="name" required><br><br>
+    <!-- Email: <input type="email" name="email" required><br><br> -->
+    Subject: <input type="text" name="subject" required><br><br>
+    Description:<br>
+    <textarea name="description" required></textarea><br><br>
+    <button type="submit">Submit</button>
+</form>
+
+{% endblock %}
